@@ -1,0 +1,47 @@
+settings:
+  language: en_us
+  require-permission: true
+  allow-cross-server-teleport: true
+  allow-same-server-teleport: true
+  allow-console-teleport: true
+  teleport-timeout-seconds: 10
+  check-target-vanish: true
+  respect-whitelist: true
+  respect-blacklist: true
+  exact-location-teleport: false
+
+messages:
+  prefix: "&8[&bNexusTP&8]&r "
+  no-permission: "&cYou do not have permission to use this command."
+  player-not-found: "&cPlayer not found."
+  target-vanished: "&cPlayer not found."
+  server-blocked: "&cYou cannot teleport to that server."
+  whitelist-denied: "&cYou are not whitelisted for that server."
+  blacklist-denied: "&cYou are blacklisted from that server."
+  teleport-started: "&aTeleporting to &f%target%&a..."
+  teleport-success: "&aTeleported to &f%target%&a."
+  teleport-success-other: "&aTeleported &f%player% &ato &f%target%&a."
+  exact-location-unavailable: "&eConnected to &f%server%&e. Exact location teleport requires a backend companion plugin."
+  connection-failed: "&cCould not connect to the destination server."
+  invalid-usage: "&cUsage: /tp <player> or /tp <player> <targetPlayer>"
+  console-unsupported: "&cConsole must use /tp <player> <targetPlayer>."
+  reload-success: "&aNexusTP configuration reloaded."
+  reload-failed: "&cNexusTP reload failed. Previous config is still active."
+  info: "&bNexusTP &f%version% &7- Velocity cross-server teleportation."
+
+servers:
+  enabled: []
+  disabled: []
+
+permissions:
+  admin-bypass: nexustp.admin.bypass
+  teleport-self: nexustp.command.tp
+  teleport-others: nexustp.command.tp.others
+  reload: nexustp.command.reload
+  bypass-vanish: nexustp.bypass.vanish
+  bypass-whitelist: nexustp.bypass.whitelist
+  bypass-blacklist: nexustp.bypass.blacklist
+  bypass-disabled-server: nexustp.bypass.disabled-server
+
+access-control:
+  servers: {}
